@@ -1,0 +1,7 @@
+{
+  "name": "wallpaperionic",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
